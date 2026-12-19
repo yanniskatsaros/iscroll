@@ -1,0 +1,12 @@
+.{
+    .name = .iscroll,
+    .version = "0.1.0",
+    .fingerprint = 0xdf974968855a775c,
+    .minimum_zig_version = "0.18.0-dev",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
